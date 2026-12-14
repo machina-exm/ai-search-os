@@ -1,0 +1,15 @@
+{
+  "name": "ai-search-os",
+  "version": "1.0.0",
+  "private": true,
+  "description": "1 Shared Brain + 3 Lanes AI Business OS running inside Claude Code with a live file-backed BoardUI Control Center.",
+  "scripts": {
+    "dev": "npm --prefix dashboard run dev",
+    "build": "npm --prefix dashboard run build",
+    "start": "npm --prefix dashboard run start",
+    "demo:seed": "node scripts/demo-state.mjs seed",
+    "demo:reset": "node scripts/demo-state.mjs reset",
+    "setup:apis": "node scripts/setup-apis.mjs",
+    "deploy:cf": "node scripts/deploy-cloudflare.mjs"
+  }
+}

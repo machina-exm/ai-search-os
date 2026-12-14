@@ -1,0 +1,563 @@
+{
+  "founderBrief": {
+    "date": "Monday, Dec 14, 2026",
+    "estimatedReviewMinutes": 18,
+    "headline": "7 active retainers running cleanly ($55.5k MRR). 9 Pull Requests and 4 outreach emails are ready for your sign-off.",
+    "urgentAttention": [
+      {
+        "severity": "high",
+        "client": "VaultShift",
+        "issue": "ChatGPT citation share dipped -2.1% after Vanta updated their 2026 pricing guide.",
+        "action": "Autopilot already opened counter-refresh PR #142 — review and merge in 2 minutes."
+      },
+      {
+        "severity": "medium",
+        "client": "QueryDock",
+        "issue": "Release v3.4 lowered storage pricing ($0.12 -> $0.09/GB); 4 older blog posts still showed old numbers.",
+        "action": "PR #188 auto-synced all 4 guides — ready to approve."
+      },
+      {
+        "severity": "low",
+        "client": "Lane 1 Pipeline",
+        "issue": "4 high-fit B2B SaaS teardowns (TraceGrid, PayLedger, KeyVaultX, FormCraft AI) have emails staged.",
+        "action": "Approve in Lane 1 ($31.5k/mo potential new MRR)."
+      }
+    ],
+    "winsReadyForCaseStudy": [
+      "LedgerFlow crossed 48.6% AI citation share (+19.2% in 90 days) and 112k monthly Google clicks.",
+      "StackPulse jumped +14.8% in ChatGPT & Perplexity citations within 12 days of unblocking AI crawlers."
+    ]
+  },
+  "parallelAgents": [
+    {
+      "id": "ag-1",
+      "agent": "ops",
+      "client": "All 7 Clients",
+      "task": "06:00 AM scheduled site health, crawler & commit fact-check sweep",
+      "status": "completed",
+      "duration": "1m 42s",
+      "prsOpened": 2,
+      "timestamp": "06:01 AM"
+    },
+    {
+      "id": "ag-2",
+      "agent": "builder",
+      "client": "VaultShift",
+      "task": "Counter-refresh /vs/vanta & SOC 2 cost breakdown (PR #142)",
+      "status": "completed",
+      "duration": "2m 18s",
+      "prsOpened": 1,
+      "timestamp": "06:14 AM"
+    },
+    {
+      "id": "ag-3",
+      "agent": "builder",
+      "client": "StackPulse",
+      "task": "Build /vs/datadog pricing page + 5 internal links (PR #227)",
+      "status": "completed",
+      "duration": "3m 05s",
+      "prsOpened": 1,
+      "timestamp": "08:12 AM"
+    },
+    {
+      "id": "ag-4",
+      "agent": "qa",
+      "client": "StackPulse",
+      "task": "Verify 40-word answer lead, proof-kb refs & anti-slop check (98/100)",
+      "status": "completed",
+      "duration": "0m 38s",
+      "prsOpened": 0,
+      "timestamp": "08:13 AM"
+    },
+    {
+      "id": "ag-5",
+      "agent": "scout",
+      "client": "TraceGrid (Prospect)",
+      "task": "Live visibility teardown + 4-sentence outreach email staged",
+      "status": "completed",
+      "duration": "1m 11s",
+      "prsOpened": 0,
+      "timestamp": "08:15 AM"
+    },
+    {
+      "id": "ag-6",
+      "agent": "builder",
+      "client": "RelayDesk",
+      "task": "Update /vs/intercom-fin 10k-ticket pricing matrix (PR #309)",
+      "status": "completed",
+      "duration": "2m 24s",
+      "prsOpened": 1,
+      "timestamp": "09:04 AM"
+    },
+    {
+      "id": "ag-7",
+      "agent": "builder",
+      "client": "StackPulse",
+      "task": "AEO draft of /blog/monitor-llm-api-latency (1,190 words): 9 AI tells flagged, waiting for the anti-slop pass",
+      "status": "completed",
+      "duration": "2m 51s",
+      "prsOpened": 0,
+      "timestamp": "09:22 AM"
+    },
+    {
+      "id": "ag-8",
+      "agent": "scout",
+      "client": "StackPulse",
+      "task": "Link outreach batch: 6 ranking pages vetted, 4 SEND and 2 CUT, pitches staged for approval",
+      "status": "completed",
+      "duration": "1m 34s",
+      "prsOpened": 0,
+      "timestamp": "09:40 AM"
+    },
+    {
+      "id": "ag-9",
+      "agent": "ops",
+      "client": "All 7 Clients",
+      "task": "Freshness sweep: 4 money pages past day 25 of the 30-day AI window flagged for a refresh",
+      "status": "completed",
+      "duration": "0m 47s",
+      "prsOpened": 0,
+      "timestamp": "10:05 AM"
+    }
+  ],
+  "monthlyReports": [
+    {
+      "client": "LedgerFlow",
+      "period": "November 2026",
+      "googleClicksChange": "+52.1%",
+      "aiCitationsChange": "+19.2%",
+      "mergedPrs": 19,
+      "topWin": "/vs/netsuite reached Google #5 and 56% citation share in Perplexity",
+      "status": "sent"
+    },
+    {
+      "client": "StackPulse",
+      "period": "November 2026",
+      "googleClicksChange": "+38.4%",
+      "aiCitationsChange": "+14.8%",
+      "mergedPrs": 14,
+      "topWin": "Unblocked GPTBot + PerplexityBot and shipped 18-region latency benchmark",
+      "status": "sent"
+    },
+    {
+      "client": "RelayDesk",
+      "period": "November 2026",
+      "googleClicksChange": "+44.2%",
+      "aiCitationsChange": "+16.5%",
+      "mergedPrs": 16,
+      "topWin": "68% autonomous ticket proof card cited across 11 pages and 134 ChatGPT answers",
+      "status": "ready_to_send"
+    },
+    {
+      "client": "QueryDock",
+      "period": "November 2026",
+      "googleClicksChange": "+33.7%",
+      "aiCitationsChange": "+11.4%",
+      "mergedPrs": 11,
+      "topWin": "Ranked #4 for 'postgres preview branches' + auto-synced v3.4 pricing",
+      "status": "ready_to_send"
+    }
+  ],
+  "compoundingLoop": [
+    {
+      "id": "cmp-1",
+      "type": "sop_upgrade",
+      "date": "Dec 12",
+      "trigger": "Founder edited PR #219 on StackPulse to add an explicit 'Where Competitor Wins' row in /vs/ tables.",
+      "permanentChange": "Updated brain/voice.md + deliver skill — every future comparison page across all 7 clients now includes honest tradeoff rows automatically.",
+      "impact": "Applied to 7 clients"
+    },
+    {
+      "id": "cmp-2",
+      "type": "proof_to_lane1",
+      "date": "Dec 11",
+      "trigger": "StackPulse jumped +14.8% in AI citations after fixing robots.txt AI-crawler blocks.",
+      "permanentChange": "Converted into anonymized LinkedIn/X teardown post -> 48,200 impressions and 6 inbound SaaS leads in Lane 1.",
+      "impact": "6 inbound leads"
+    },
+    {
+      "id": "cmp-3",
+      "type": "sop_upgrade",
+      "date": "Dec 08",
+      "trigger": "QA subagent caught a client-side React pricing calculator invisible to crawlers on LedgerFlow.",
+      "permanentChange": "Added SSR HTML table check to Day-1 technical audit across all current and future clients.",
+      "impact": "Zero blind calculators"
+    },
+    {
+      "id": "cmp-4",
+      "type": "proof_to_lane1",
+      "date": "Dec 06",
+      "trigger": "LedgerFlow HTML pricing table lifted ChatGPT citation share from 9% to 41%.",
+      "permanentChange": "Published anonymized breakdown -> 71,400 impressions and 11 inbound leads feeding Lane 1.",
+      "impact": "11 inbound leads"
+    }
+  ],
+  "backlinkScaling": {
+    "totalMonthlyBudgetUsd": 5871,
+    "linksOrderedPerMonth": 19,
+    "outreachLinksEarnedPerMonth": 6,
+    "velocity": [
+      {
+        "month": "Jul",
+        "linkdr": 6,
+        "earned": 1
+      },
+      {
+        "month": "Aug",
+        "linkdr": 9,
+        "earned": 2
+      },
+      {
+        "month": "Sep",
+        "linkdr": 12,
+        "earned": 3
+      },
+      {
+        "month": "Oct",
+        "linkdr": 14,
+        "earned": 4
+      },
+      {
+        "month": "Nov",
+        "linkdr": 17,
+        "earned": 5
+      },
+      {
+        "month": "Dec",
+        "linkdr": 19,
+        "earned": 6
+      }
+    ],
+    "allocation": [
+      {
+        "client": "RelayDesk",
+        "slug": "relaydesk",
+        "tier": "Category Leader",
+        "monthlyBudgetUsd": 1311,
+        "linksPerMonth": 4,
+        "tierMix": "2× DR 40+ + 2× DR 50+",
+        "targetPage": "/vs/intercom-fin"
+      },
+      {
+        "client": "LedgerFlow",
+        "slug": "ledgerflow",
+        "tier": "Category Leader",
+        "monthlyBudgetUsd": 1254,
+        "linksPerMonth": 3,
+        "tierMix": "2× DR 50+ + 1× DR 60+",
+        "targetPage": "/solutions/multi-entity"
+      },
+      {
+        "client": "StackPulse",
+        "slug": "stackpulse",
+        "tier": "Scale",
+        "monthlyBudgetUsd": 931,
+        "linksPerMonth": 3,
+        "tierMix": "2× DR 40+ + 1× DR 50+",
+        "targetPage": "/vs/datadog"
+      },
+      {
+        "client": "VaultShift",
+        "slug": "vaultshift",
+        "tier": "Scale",
+        "monthlyBudgetUsd": 760,
+        "linksPerMonth": 2,
+        "tierMix": "2× DR 50+",
+        "targetPage": "/vs/vanta"
+      },
+      {
+        "client": "QueryDock",
+        "slug": "querydock",
+        "tier": "Scale",
+        "monthlyBudgetUsd": 722,
+        "linksPerMonth": 3,
+        "tierMix": "1× DR 30+ + 2× DR 40+",
+        "targetPage": "/vs/neon"
+      },
+      {
+        "client": "ShipBridge",
+        "slug": "shipbridge",
+        "tier": "Growth",
+        "monthlyBudgetUsd": 551,
+        "linksPerMonth": 2,
+        "tierMix": "2× DR 40+",
+        "targetPage": "/vs/github-merge-queue"
+      },
+      {
+        "client": "MetricLoom",
+        "slug": "metricloom",
+        "tier": "Growth",
+        "monthlyBudgetUsd": 342,
+        "linksPerMonth": 2,
+        "tierMix": "2× DR 30+",
+        "targetPage": "/vs/mixpanel"
+      }
+    ]
+  },
+  "freshnessAndBlitz": {
+    "freshWindowDays": 30,
+    "warnAtDays": 25,
+    "pages": [
+      {
+        "id": "mp-stackpulse-1",
+        "client": "StackPulse",
+        "slug": "stackpulse",
+        "url": "/vs/datadog",
+        "keyword": "datadog alternative for kubernetes",
+        "freshnessDays": 6,
+        "chatgptCitations30d": 61,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-stackpulse-2",
+        "client": "StackPulse",
+        "slug": "stackpulse",
+        "url": "/pricing",
+        "keyword": "flat rate observability pricing",
+        "freshnessDays": 27,
+        "chatgptCitations30d": 44,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-stackpulse-3",
+        "client": "StackPulse",
+        "slug": "stackpulse",
+        "url": "/alternatives/pagerduty",
+        "keyword": "pagerduty replacement for startups",
+        "freshnessDays": 12,
+        "chatgptCitations30d": 38,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-ledgerflow-1",
+        "client": "LedgerFlow",
+        "slug": "ledgerflow",
+        "url": "/vs/netsuite",
+        "keyword": "netsuite alternative multi entity",
+        "freshnessDays": 3,
+        "chatgptCitations30d": 92,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-ledgerflow-2",
+        "client": "LedgerFlow",
+        "slug": "ledgerflow",
+        "url": "/solutions/multi-entity",
+        "keyword": "multi entity accounting software saas",
+        "freshnessDays": 26,
+        "chatgptCitations30d": 57,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-querydock-1",
+        "client": "QueryDock",
+        "slug": "querydock",
+        "url": "/vs/neon",
+        "keyword": "serverless postgres branching",
+        "freshnessDays": 11,
+        "chatgptCitations30d": 49,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-querydock-2",
+        "client": "QueryDock",
+        "slug": "querydock",
+        "url": "/blog/postgres-pr-branches",
+        "keyword": "postgres preview branches github actions",
+        "freshnessDays": 29,
+        "chatgptCitations30d": 33,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-relaydesk-1",
+        "client": "RelayDesk",
+        "slug": "relaydesk",
+        "url": "/vs/intercom-fin",
+        "keyword": "intercom fin alternative",
+        "freshnessDays": 8,
+        "chatgptCitations30d": 73,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-relaydesk-2",
+        "client": "RelayDesk",
+        "slug": "relaydesk",
+        "url": "/pricing",
+        "keyword": "flat rate ai support desk pricing",
+        "freshnessDays": 19,
+        "chatgptCitations30d": 41,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-vaultshift-1",
+        "client": "VaultShift",
+        "slug": "vaultshift",
+        "url": "/vs/vanta",
+        "keyword": "vanta alternative for startups",
+        "freshnessDays": 2,
+        "chatgptCitations30d": 36,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-vaultshift-2",
+        "client": "VaultShift",
+        "slug": "vaultshift",
+        "url": "/blog/soc2-real-cost",
+        "keyword": "soc 2 cost for startups",
+        "freshnessDays": 22,
+        "chatgptCitations30d": 28,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-metricloom-1",
+        "client": "MetricLoom",
+        "slug": "metricloom",
+        "url": "/vs/mixpanel",
+        "keyword": "lightweight mixpanel alternative",
+        "freshnessDays": 17,
+        "chatgptCitations30d": 24,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-shipbridge-1",
+        "client": "ShipBridge",
+        "slug": "shipbridge",
+        "url": "/vs/github-merge-queue",
+        "keyword": "github merge queue alternative",
+        "freshnessDays": 9,
+        "chatgptCitations30d": 22,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      },
+      {
+        "id": "mp-shipbridge-2",
+        "client": "ShipBridge",
+        "slug": "shipbridge",
+        "url": "/pricing",
+        "keyword": "github actions remote cache pricing",
+        "freshnessDays": 28,
+        "chatgptCitations30d": 17,
+        "refreshQueued": false,
+        "lastRefreshNote": ""
+      }
+    ],
+    "blitzes": [
+      {
+        "id": "blz-sp-1",
+        "client": "StackPulse",
+        "slug": "stackpulse",
+        "targetUrl": "/vs/datadog",
+        "keyword": "datadog alternative for kubernetes",
+        "startRank": 14,
+        "currentRank": 4,
+        "goalRank": 3,
+        "day": 21,
+        "totalDays": 30,
+        "status": "on_track"
+      },
+      {
+        "id": "blz-sp-2",
+        "client": "StackPulse",
+        "slug": "stackpulse",
+        "targetUrl": "/alternatives/pagerduty",
+        "keyword": "pagerduty replacement for startups",
+        "startRank": 17,
+        "currentRank": 9,
+        "goalRank": 3,
+        "day": 9,
+        "totalDays": 30,
+        "status": "on_track"
+      },
+      {
+        "id": "blz-lf-1",
+        "client": "LedgerFlow",
+        "slug": "ledgerflow",
+        "targetUrl": "/vs/netsuite",
+        "keyword": "netsuite alternative multi entity",
+        "startRank": 11,
+        "currentRank": 3,
+        "goalRank": 3,
+        "day": 27,
+        "totalDays": 30,
+        "status": "goal_reached"
+      },
+      {
+        "id": "blz-qd-1",
+        "client": "QueryDock",
+        "slug": "querydock",
+        "targetUrl": "/vs/neon",
+        "keyword": "serverless postgres branching",
+        "startRank": 12,
+        "currentRank": 6,
+        "goalRank": 3,
+        "day": 18,
+        "totalDays": 30,
+        "status": "on_track"
+      },
+      {
+        "id": "blz-rd-1",
+        "client": "RelayDesk",
+        "slug": "relaydesk",
+        "targetUrl": "/vs/intercom-fin",
+        "keyword": "intercom fin alternative",
+        "startRank": 16,
+        "currentRank": 7,
+        "goalRank": 3,
+        "day": 14,
+        "totalDays": 30,
+        "status": "on_track"
+      },
+      {
+        "id": "blz-vs-1",
+        "client": "VaultShift",
+        "slug": "vaultshift",
+        "targetUrl": "/vs/vanta",
+        "keyword": "vanta alternative for startups",
+        "startRank": 19,
+        "currentRank": 13,
+        "goalRank": 3,
+        "day": 6,
+        "totalDays": 30,
+        "status": "on_track"
+      },
+      {
+        "id": "blz-ml-1",
+        "client": "MetricLoom",
+        "slug": "metricloom",
+        "targetUrl": "/vs/mixpanel",
+        "keyword": "lightweight mixpanel alternative",
+        "startRank": 15,
+        "currentRank": 8,
+        "goalRank": 3,
+        "day": 12,
+        "totalDays": 30,
+        "status": "on_track"
+      },
+      {
+        "id": "blz-sb-1",
+        "client": "ShipBridge",
+        "slug": "shipbridge",
+        "targetUrl": "/vs/github-merge-queue",
+        "keyword": "github merge queue alternative",
+        "startRank": 18,
+        "currentRank": 10,
+        "goalRank": 3,
+        "day": 10,
+        "totalDays": 30,
+        "status": "on_track"
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "name": "RankSignal Studio",
+  "tagline": "AI Search Agency (Google SEO + AI Engine Citations)",
+  "operator": "Solo Founder + Claude Code OS",
+  "mode": "demo",
+  "currency": "USD",
+  "mrr": 55500,
+  "mrrDeltaPct": 18.4,
+  "activeClients": 7,
+  "capacityMaxClients": 20,
+  "operatorHoursPerWeek": 5.5,
+  "avgMarginPct": 86.8,
+  "totalMergedPrs90d": 148,
+  "openPrsAwaitingReview": 9,
+  "totalAiCitationsTracked": 1842,
+  "aiCitationLift90dPct": 164.2,
+  "googleClicks90d": 412800,
+  "googleClicksDeltaPct": 41.6,
+  "monthlyHistory": [
+    {
+      "month": "Jan",
+      "mrr": 19500,
+      "lastYearMrr": 9000,
+      "googleClicks": 142000,
+      "aiCitations": 210,
+      "mergedPrs": 18
+    },
+    {
+      "month": "Feb",
+      "mrr": 24000,
+      "lastYearMrr": 11500,
+      "googleClicks": 158000,
+      "aiCitations": 295,
+      "mergedPrs": 24
+    },
+    {
+      "month": "Mar",
+      "mrr": 28500,
+      "lastYearMrr": 13500,
+      "googleClicks": 179000,
+      "aiCitations": 390,
+      "mergedPrs": 31
+    },
+    {
+      "month": "Apr",
+      "mrr": 31500,
+      "lastYearMrr": 15000,
+      "googleClicks": 205000,
+      "aiCitations": 510,
+      "mergedPrs": 35
+    },
+    {
+      "month": "May",
+      "mrr": 36000,
+      "lastYearMrr": 16500,
+      "googleClicks": 234000,
+      "aiCitations": 645,
+      "mergedPrs": 42
+    },
+    {
+      "month": "Jun",
+      "mrr": 39000,
+      "lastYearMrr": 18000,
+      "googleClicks": 261000,
+      "aiCitations": 780,
+      "mergedPrs": 46
+    },
+    {
+      "month": "Jul",
+      "mrr": 43500,
+      "lastYearMrr": 19500,
+      "googleClicks": 289000,
+      "aiCitations": 940,
+      "mergedPrs": 51
+    },
+    {
+      "month": "Aug",
+      "mrr": 43500,
+      "lastYearMrr": 21000,
+      "googleClicks": 318000,
+      "aiCitations": 1120,
+      "mergedPrs": 49
+    },
+    {
+      "month": "Sep",
+      "mrr": 48000,
+      "lastYearMrr": 22500,
+      "googleClicks": 344000,
+      "aiCitations": 1310,
+      "mergedPrs": 54
+    },
+    {
+      "month": "Oct",
+      "mrr": 48000,
+      "lastYearMrr": 24000,
+      "googleClicks": 368000,
+      "aiCitations": 1495,
+      "mergedPrs": 58
+    },
+    {
+      "month": "Nov",
+      "mrr": 51000,
+      "lastYearMrr": 25500,
+      "googleClicks": 391000,
+      "aiCitations": 1680,
+      "mergedPrs": 61
+    },
+    {
+      "month": "Dec",
+      "mrr": 55500,
+      "lastYearMrr": 27000,
+      "googleClicks": 412800,
+      "aiCitations": 1842,
+      "mergedPrs": 66
+    }
+  ],
+  "aiEngineBreakdown": [
+    {
+      "engine": "ChatGPT",
+      "clientShare": 38,
+      "competitorTop": 29,
+      "promptsTracked": 620,
+      "citationsThisMonth": 694,
+      "deltaPct": 24.1
+    },
+    {
+      "engine": "Perplexity",
+      "clientShare": 46,
+      "competitorTop": 24,
+      "promptsTracked": 540,
+      "citationsThisMonth": 518,
+      "deltaPct": 31.8
+    },
+    {
+      "engine": "Google AI Overviews",
+      "clientShare": 33,
+      "competitorTop": 31,
+      "promptsTracked": 680,
+      "citationsThisMonth": 342,
+      "deltaPct": 19.4
+    },
+    {
+      "engine": "Claude",
+      "clientShare": 29,
+      "competitorTop": 22,
+      "promptsTracked": 410,
+      "citationsThisMonth": 168,
+      "deltaPct": 27.6
+    },
+    {
+      "engine": "Gemini",
+      "clientShare": 31,
+      "competitorTop": 26,
+      "promptsTracked": 450,
+      "citationsThisMonth": 120,
+      "deltaPct": 15.2
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "dataforseo",
+    "name": "DataForSEO MCP",
+    "role": "Google SEO + AI Engine Citations (ChatGPT, Perplexity, Claude, Gemini, AI Overviews)",
+    "lanes": ["Lane 1: Get Clients", "Lane 2: Deliver", "Lane 3: Scale"],
+    "envKeys": ["DATAFORSEO_LOGIN", "DATAFORSEO_PASSWORD"],
+    "setupMinutes": "60 sec",
+    "costNote": "Pay-as-you-go (~$0.01–$0.05 per live audit)",
+    "plainEnglishWhy": "One single API key gives Claude Code live Google rankings, keyword gaps, AND real citation tracking across ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews.",
+    "setupSteps": [
+      "Create a DataForSEO account and grab your API login + password.",
+      "Paste DATAFORSEO_LOGIN and DATAFORSEO_PASSWORD into .env (or enter them below).",
+      "Copy .mcp.json.example to .mcp.json so Claude Code loads the DataForSEO MCP server automatically."
+    ]
+  },
+  {
+    "id": "gsc",
+    "name": "Google Search Console + LinkDR MCP",
+    "role": "One endpoint, two jobs: real Search Console clicks and Page-2 URLs, plus prefilled LinkDR backlink quotes",
+    "lanes": ["Lane 2: Deliver", "Lane 3: Scale"],
+    "envKeys": ["GSC_MCP_URL", "GSC_SITE_URL"],
+    "setupMinutes": "30 sec",
+    "costNote": "Free read-only Search Console data",
+    "plainEnglishWhy": "https://linkdr.com/mcp does both halves of ranking work. It reads Search Console for free to find pages sitting at positions 5–20, and it quotes vetted LinkDR backlinks for the money pages that need authority to move.",
+    "safetyNote": "A backlink quote comes back as a prefilled checkout link. You review and pay in the browser. It never auto-charges a card.",
+    "setupSteps": [
+      "Authorize your Search Console property once with the hosted MCP at https://linkdr.com/mcp. Read-only, no Google Cloud project needed.",
+      "Set GSC_SITE_URL in .env to your client's verified property (e.g. https://stackpulse.io).",
+      "Claude Code pulls live clicks and Page-2 URLs during Monthly Refreshes, and requests LinkDR quotes when you run /backlinks. Every quote waits for your approval in Lane 2."
+    ]
+  },
+  {
+    "id": "github",
+    "name": "GitHub CLI (gh)",
+    "role": "Opens real Pull Requests, branch diffs, and technical fixes directly in client repos",
+    "lanes": ["Lane 2: Deliver", "Lane 3: Scale"],
+    "envKeys": ["GITHUB_TOKEN", "GITHUB_DEFAULT_ORG"],
+    "setupMinutes": "30 sec",
+    "costNote": "Free with GitHub CLI",
+    "plainEnglishWhy": "Turns Claude Code from an advice chatbot into a real shipping engine — opening review-ready Pull Requests instead of audit PDFs nobody reads.",
+    "setupSteps": [
+      "Run `gh auth login` once in your terminal (or set GITHUB_TOKEN in .env).",
+      "Grant repo access to each client's marketing or docs repository.",
+      "Every PR appears here in the Control Center with a live diff for 1-click approval."
+    ]
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail MCP",
+    "role": "Stages Lane 1 outreach, Lane 2 link pitches and monthly Lane 3 ROI reports as drafts",
+    "lanes": ["Lane 1: Get Clients", "Lane 2: Deliver", "Lane 3: Scale"],
+    "envKeys": ["GMAIL_USER", "GMAIL_MCP_CONNECTED"],
+    "setupMinutes": "45 sec",
+    "costNote": "Free with Google Workspace / Gmail",
+    "plainEnglishWhy": "Never sends unreviewed spam. Claude Code stages teardown emails, honest link pitches and monthly ROI summaries as Gmail drafts waiting for your 1-click sign-off.",
+    "setupSteps": [
+      "Enable the `gmail` block in .mcp.json and run Claude Code once to complete OAuth.",
+      "Set GMAIL_USER in .env so the Control Center tracks your connected inbox.",
+      "Approve staged outreach in Lane 1, link pitches in Lane 2 or monthly reports in Lane 3 to push straight to Gmail."
+    ]
+  }
+]

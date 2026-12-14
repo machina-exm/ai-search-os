@@ -1,0 +1,322 @@
+{
+  "summary": {
+    "prospectsQualified": 42,
+    "teardownsGenerated": 28,
+    "emailsAwaitingApproval": 4,
+    "emailsSent30d": 24,
+    "replyRatePct": 37.5,
+    "callsBooked30d": 9,
+    "pipelineValueMonthly": 58500,
+    "inboundPostsPublished": 12
+  },
+  "funnel": [
+    {
+      "stage": "ICP Qualified",
+      "count": 42,
+      "conversionPct": 100
+    },
+    {
+      "stage": "Teardown Built",
+      "count": 28,
+      "conversionPct": 66.7
+    },
+    {
+      "stage": "Outreach Approved",
+      "count": 24,
+      "conversionPct": 57.1
+    },
+    {
+      "stage": "Positive Replies",
+      "count": 9,
+      "conversionPct": 37.5
+    },
+    {
+      "stage": "Calls Booked",
+      "count": 7,
+      "conversionPct": 29.2
+    },
+    {
+      "stage": "Closed Retainers",
+      "count": 3,
+      "conversionPct": 12.5
+    }
+  ],
+  "prospects": [
+    {
+      "id": "pros-01",
+      "company": "TraceGrid",
+      "domain": "tracegrid.io",
+      "category": "Distributed Tracing SaaS",
+      "icpScore": 96,
+      "estimatedRetainer": 7500,
+      "contactName": "Maya Lin",
+      "contactRole": "VP of Marketing",
+      "contactEmail": "maya@tracegrid.io",
+      "googleScore": 48,
+      "aiVisibilityScore": 14,
+      "competitorCitingInstead": [
+        "Datadog",
+        "Honeycomb",
+        "Grafana Tempo"
+      ],
+      "fatalBlockers": [
+        "robots.txt blocks PerplexityBot and GPTBot on /docs and /blog",
+        "Zero /vs/ comparison pages for top 6 competitor switching queries",
+        "44% of blog posts bury the answer below 300 words of intro filler"
+      ],
+      "topMissedPrompts": [
+        "Best OpenTelemetry tracing tool for Kubernetes teams under 50 engineers",
+        "Datadog APM alternative with predictable ingest pricing",
+        "Low-overhead distributed tracing comparison 2026"
+      ],
+      "outreachStatus": "awaiting_approval",
+      "emailSubject": "TraceGrid isn't showing up in ChatGPT or Perplexity (quick 3-point fix)",
+      "emailBody": "Maya — ran a quick visibility check across 25 OpenTelemetry buying prompts in Google, ChatGPT, and Perplexity.\n\nHoneycomb and Datadog get cited in 19 of 25 answers. TraceGrid appears in 2, mostly because robots.txt currently blocks PerplexityBot and GPTBot from reading /docs, and you have no /vs/ pricing breakdown pages.\n\nPut together a 1-page breakdown showing the exact crawler lines and the 4 highest-intent pages we'd ship as PRs in week 1. Want me to send the link over?",
+      "createdAt": "2026-12-14T08:15:00Z"
+    },
+    {
+      "id": "pros-02",
+      "company": "PayLedger",
+      "domain": "payledger.com",
+      "category": "B2B Usage-Based Billing",
+      "icpScore": 93,
+      "estimatedRetainer": 12000,
+      "contactName": "Daniel Brooks",
+      "contactRole": "Co-founder & CEO",
+      "contactEmail": "daniel@payledger.com",
+      "googleScore": 61,
+      "aiVisibilityScore": 22,
+      "competitorCitingInstead": [
+        "Stripe Billing",
+        "Orb",
+        "Metronome"
+      ],
+      "fatalBlockers": [
+        "Pricing calculator renders client-side only — crawlers see empty shell",
+        "14 high-intent articles stuck in Google positions 7–15 with weak titles",
+        "Missing verified latency and billing accuracy benchmarks on landing pages"
+      ],
+      "topMissedPrompts": [
+        "Best usage-based billing engine for AI API companies",
+        "Orb vs Metronome vs Stripe Billing cost at 50M events/mo",
+        "How to implement real-time credit drawdown billing"
+      ],
+      "outreachStatus": "awaiting_approval",
+      "emailSubject": "Why Orb gets cited instead of PayLedger on AI billing prompts",
+      "emailBody": "Daniel — checked how ChatGPT, Claude, and Google AI Overviews answer 'best usage-based billing for AI startups'.\n\nOrb and Metronome show up in 82% of answers while PayLedger is missing because your pricing page renders client-side and none of your comparison tables use plain HTML.\n\nWe mapped the 3 fixes + 5 comparison pages that would capture those queries as review-ready PRs. Happy to share the 1-page teardown if useful.",
+      "createdAt": "2026-12-14T07:40:00Z"
+    },
+    {
+      "id": "pros-03",
+      "company": "KeyVaultX",
+      "domain": "keyvaultx.dev",
+      "category": "Secrets Management for DevOps",
+      "icpScore": 91,
+      "estimatedRetainer": 7500,
+      "contactName": "Soren Patel",
+      "contactRole": "Head of Growth",
+      "contactEmail": "soren@keyvaultx.dev",
+      "googleScore": 54,
+      "aiVisibilityScore": 19,
+      "competitorCitingInstead": [
+        "Doppler",
+        "Infisical",
+        "HashiCorp Vault"
+      ],
+      "fatalBlockers": [
+        "Orphaned /pricing and /enterprise pages have fewer than 3 internal links",
+        "No structured FAQ or comparison schema on core landing pages",
+        "Zero presence in 11 high-ranking Reddit threads cited by Perplexity"
+      ],
+      "topMissedPrompts": [
+        "Doppler alternative that self-hosts cleanly in Kubernetes",
+        "Best secrets manager for SOC 2 startups in 2026",
+        "HashiCorp Vault vs modern developer secrets managers"
+      ],
+      "outreachStatus": "awaiting_approval",
+      "emailSubject": "11 Reddit threads Perplexity cites for secrets managers (missing KeyVaultX)",
+      "emailBody": "Soren — pulled the exact source URLs Perplexity and ChatGPT cite when developers ask for a Doppler or HashiCorp Vault alternative.\n\n11 of the top cited pages are open Reddit threads plus 4 competitor /vs/ pages. Your /pricing page also only has 2 internal links pointing to it across 68 blog posts.\n\nBuilt a quick scorecard with the exact threads and link map. Want me to drop it here?",
+      "createdAt": "2026-12-13T21:10:00Z"
+    },
+    {
+      "id": "pros-04",
+      "company": "FormCraft AI",
+      "domain": "formcraft.co",
+      "category": "B2B Onboarding & Intake Forms",
+      "icpScore": 88,
+      "estimatedRetainer": 4500,
+      "contactName": "Claire Moreau",
+      "contactRole": "Founder",
+      "contactEmail": "claire@formcraft.co",
+      "googleScore": 67,
+      "aiVisibilityScore": 28,
+      "competitorCitingInstead": [
+        "Typeform",
+        "Tally",
+        "Fillout"
+      ],
+      "fatalBlockers": [
+        "Duplicate title tags across 19 template pages causing keyword cannibalization",
+        "Missing seat-based pricing comparison vs Typeform Business"
+      ],
+      "topMissedPrompts": [
+        "Best Typeform alternative for B2B lead qualification",
+        "Conditional intake forms with HubSpot + CRM sync"
+      ],
+      "outreachStatus": "awaiting_approval",
+      "emailSubject": "Found 19 cannibalized template URLs on formcraft.co",
+      "emailBody": "Claire — quick heads-up from an automated crawl of formcraft.co: 19 of your B2B form template pages share nearly identical title tags, splitting clicks between positions 8 and 16 while Fillout takes the AI Overview slot.\n\nWe put together the exact merge/title map + the Typeform pricing comparison gap. Want me to send the breakdown over?",
+      "createdAt": "2026-12-13T18:20:00Z"
+    },
+    {
+      "id": "pros-05",
+      "company": "QueuePulse",
+      "domain": "queuepulse.io",
+      "category": "Background Jobs & Workflow Engine",
+      "icpScore": 94,
+      "estimatedRetainer": 7500,
+      "contactName": "Alex Rivera",
+      "contactRole": "CTO",
+      "contactEmail": "alex@queuepulse.io",
+      "googleScore": 59,
+      "aiVisibilityScore": 31,
+      "competitorCitingInstead": [
+        "Inngest",
+        "Trigger.dev",
+        "Temporal"
+      ],
+      "fatalBlockers": [
+        "Blog subdomain blog.queuepulse.io splits domain authority from main app",
+        "No benchmark proof cards backing latency claims"
+      ],
+      "topMissedPrompts": [
+        "Temporal vs Inngest vs lightweight TypeScript job queues",
+        "Best serverless background queue for Next.js"
+      ],
+      "outreachStatus": "sent_replied",
+      "emailSubject": "Moving blog.queuepulse.io to /blog + the Temporal comparison gap",
+      "emailBody": "Sent Dec 11 — replied positively within 4 hours, discovery call booked for Tuesday 10:00 AM.",
+      "createdAt": "2026-12-11T14:00:00Z"
+    },
+    {
+      "id": "pros-06",
+      "company": "DocuParse",
+      "domain": "docuparse.ai",
+      "category": "Enterprise PDF & Invoice Extraction",
+      "icpScore": 90,
+      "estimatedRetainer": 7500,
+      "contactName": "Nadia Okafor",
+      "contactRole": "VP Growth",
+      "contactEmail": "nadia@docuparse.ai",
+      "googleScore": 63,
+      "aiVisibilityScore": 26,
+      "competitorCitingInstead": [
+        "LlamaParse",
+        "Reducto",
+        "Unstructured"
+      ],
+      "fatalBlockers": [
+        "Accuracy benchmark PDF trapped in unindexed download instead of HTML table",
+        "Missing /vs/reducto and /vs/llamaparse routes"
+      ],
+      "topMissedPrompts": [
+        "Most accurate PDF table parser API for financial statements",
+        "Reducto vs LlamaParse latency and cost benchmark"
+      ],
+      "outreachStatus": "call_booked",
+      "emailSubject": "Your PDF benchmark is invisible to ChatGPT & Google",
+      "emailBody": "Sent Dec 10 — call booked for Wednesday 2:00 PM.",
+      "createdAt": "2026-12-10T11:30:00Z"
+    },
+    {
+      "id": "pros-07",
+      "company": "CloudCostly",
+      "domain": "cloudcostly.com",
+      "category": "AWS FinOps & Kubernetes Cost Control",
+      "icpScore": 89,
+      "estimatedRetainer": 7500,
+      "contactName": "Liam Vance",
+      "contactRole": "Founder",
+      "contactEmail": "liam@cloudcostly.com",
+      "googleScore": 52,
+      "aiVisibilityScore": 17,
+      "competitorCitingInstead": [
+        "Vantage",
+        "Cast AI",
+        "Kubecost"
+      ],
+      "fatalBlockers": [
+        "Zero /alternatives/ pages for Kubecost or Vantage",
+        "Outdated 2024 AWS pricing numbers hurt trust in AI citations"
+      ],
+      "topMissedPrompts": [
+        "Best AWS FinOps tool for Kubernetes clusters",
+        "Vantage vs Kubecost pricing comparison"
+      ],
+      "outreachStatus": "sent",
+      "emailSubject": "Vantage owns 68% of AWS FinOps citations in Perplexity",
+      "emailBody": "Sent Dec 12 — follow-up scheduled in 3 days.",
+      "createdAt": "2026-12-12T09:15:00Z"
+    },
+    {
+      "id": "pros-08",
+      "company": "PulseMetric",
+      "domain": "pulsemetric.io",
+      "category": "SaaS Churn & Revenue Analytics",
+      "icpScore": 86,
+      "estimatedRetainer": 4500,
+      "contactName": "Hannah Park",
+      "contactRole": "Head of Marketing",
+      "contactEmail": "hannah@pulsemetric.io",
+      "googleScore": 71,
+      "aiVisibilityScore": 34,
+      "competitorCitingInstead": [
+        "ChartMogul",
+        "Baremetrics",
+        "ProfitWell"
+      ],
+      "fatalBlockers": [
+        "8 money posts dropped from pos 4 to pos 11 in last 60 days without refresh"
+      ],
+      "topMissedPrompts": [
+        "ChartMogul alternative with Stripe + Paddle sync"
+      ],
+      "outreachStatus": "call_booked",
+      "emailSubject": "8 pages that slipped off page 1 on pulsemetric.io",
+      "emailBody": "Sent Dec 9 — call booked Thursday 11:30 AM.",
+      "createdAt": "2026-12-09T16:45:00Z"
+    }
+  ],
+  "inboundPosts": [
+    {
+      "id": "inb-01",
+      "channel": "X / LinkedIn",
+      "title": "We audited 25 B2B SaaS sites: 64% accidentally block AI search crawlers in robots.txt",
+      "sourceClientWin": "Anonymized from StackPulse Day-1 teardown",
+      "status": "published",
+      "impressions": 48200,
+      "inboundLeads": 6,
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "inb-02",
+      "channel": "X / LinkedIn",
+      "title": "How moving 1 HTML pricing table above the fold jumped ChatGPT citations from 9% to 41%",
+      "sourceClientWin": "Anonymized from LedgerFlow Q4 sprint",
+      "status": "published",
+      "impressions": 71400,
+      "inboundLeads": 11,
+      "publishedAt": "2026-12-06"
+    },
+    {
+      "id": "inb-03",
+      "channel": "LinkedIn Article",
+      "title": "Why boring /vs/ pages with honest tradeoffs beat 50 generic blog posts in Perplexity",
+      "sourceClientWin": "Anonymized from RelayDesk comparison cluster",
+      "status": "ready_to_publish",
+      "impressions": 0,
+      "inboundLeads": 0,
+      "publishedAt": "Scheduled Dec 15"
+    }
+  ]
+}
