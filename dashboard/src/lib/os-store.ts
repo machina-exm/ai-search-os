@@ -112,22 +112,22 @@ export function getIntegrationsStatus(): ApiIntegrationStatus[] {
   const live: Record<ApiIntegrationStatus["id"], IntegrationLiveState> = {
     dataforseo: {
       connected: dfsLive,
-      maskedCredential: dfsLive ? `${maskValue(env.DATAFORSEO_LOGIN)} · pay-as-you-go` : "Demo fallback active",
+      maskedCredential: dfsLive ? `${maskValue(env.DATAFORSEO_LOGIN)} · pay-as-you-go` : "Ready to connect",
       mcpConfigured: Boolean(servers.dataforseo),
     },
     gsc: {
       connected: gscLive,
-      maskedCredential: gscLive ? env.GSC_SITE_URL : "Demo fallback active",
+      maskedCredential: gscLive ? env.GSC_SITE_URL : "Ready to connect",
       mcpConfigured: Boolean(servers["google-search-console"]),
     },
     github: {
       connected: ghLive,
-      maskedCredential: gh.authed ? `gh CLI · @${gh.account}` : env.GITHUB_TOKEN ? maskValue(env.GITHUB_TOKEN) : "Demo fallback active",
+      maskedCredential: gh.authed ? `gh CLI · @${gh.account}` : env.GITHUB_TOKEN ? maskValue(env.GITHUB_TOKEN) : "Ready to connect",
       mcpConfigured: gh.authed,
     },
     gmail: {
       connected: gmailLive,
-      maskedCredential: gmailLive ? maskValue(env.GMAIL_USER) : "Demo fallback active",
+      maskedCredential: gmailLive ? maskValue(env.GMAIL_USER) : "Ready to connect",
       mcpConfigured: Boolean(servers.gmail),
     },
   };

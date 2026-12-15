@@ -11,5 +11,8 @@
     "demo:reset": "node scripts/demo-state.mjs reset",
     "setup:apis": "node scripts/setup-apis.mjs",
     "deploy:cf": "node scripts/deploy-cloudflare.mjs"
+  },
+  "dependencies": {
+    "dataforseo-mcp-server": "3.1.6"
   }
 }

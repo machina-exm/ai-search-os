@@ -1,13 +1,8 @@
 {
   "mcpServers": {
     "dataforseo": {
-      "command": "npx",
-      "args": ["-y", "dataforseo-mcp-server"],
-      "env": {
-        "DATAFORSEO_USERNAME": "${DATAFORSEO_LOGIN}",
-        "DATAFORSEO_PASSWORD": "${DATAFORSEO_PASSWORD}",
-        "ENABLED_MODULES": "SERP,KEYWORDS_DATA,DATAFORSEO_LABS,ONPAGE,AI_OPTIMIZATION"
-      }
+      "command": "bash",
+      "args": ["./scripts/run-dataforseo-mcp.sh"]
     },
     "google-search-console": {
       "type": "http",

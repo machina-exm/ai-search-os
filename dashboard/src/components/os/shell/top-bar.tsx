@@ -72,9 +72,9 @@ export function TopBar({ onOpenMenu }: { onOpenMenu: () => void }) {
           <AgentThinking variant="wave" label="Running parallel sweep" tone="accent" className="hidden md:flex" />
         )}
 
-        {state && (
-          <Chip variant="caption" color={blank ? "neutral" : "purple"} className="hidden sm:inline-flex">
-            {blank ? "Blank workspace" : "Demo data"}
+        {state && blank && (
+          <Chip variant="caption" color="neutral" className="hidden sm:inline-flex">
+            Blank workspace
           </Chip>
         )}
 

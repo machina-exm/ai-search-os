@@ -153,7 +153,7 @@ function buildSanitizedSnapshot() {
     ...copy,
     connected: false,
     mode: "demo_fallback",
-    maskedCredential: "Demo fallback active",
+    maskedCredential: "Ready to connect",
     mcpConfigured: false,
   }));
 

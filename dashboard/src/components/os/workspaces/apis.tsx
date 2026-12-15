@@ -118,7 +118,7 @@ export function ApisWorkspace() {
         description="The four connections behind the OS. Each one swaps a slice of sample data for the real thing, and you can add them in any order."
         actions={
           <Chip variant="subtle" color={live === integrations.length ? "lime" : "soft"} className="tabular-nums">
-            {`${live} of ${integrations.length} live · ${integrations.length - live} on demo data`}
+            {`${live} of ${integrations.length} live`}
           </Chip>
         }
       />
@@ -168,8 +168,8 @@ export function ApisWorkspace() {
             title="Workspace data controls"
             description="Switch between the full demo and an empty workspace of your own. Brain files and API keys are never touched."
             actions={
-              <Chip variant="caption" color={blank ? "neutral" : "purple"}>
-                {blank ? "Blank workspace" : "Demo data"}
+              <Chip variant="caption" color={blank ? "neutral" : "lime"}>
+                {blank ? "Blank workspace" : "Active workspace"}
               </Chip>
             }
           />
@@ -253,7 +253,7 @@ function IntegrationCard({ integration }: { integration: ApiIntegrationStatus })
         </div>
         <Chip variant="caption" color={integration.connected ? "lime" : "yellow"} className="shrink-0 gap-1.5">
           <StatusDot color={integration.connected ? "green" : "yellow"} halo={false} />
-          {integration.connected ? "Live" : "Demo fallback"}
+          {integration.connected ? "Live" : "Not connected"}
         </Chip>
       </div>
 
