@@ -7,3 +7,4 @@ Every piece of writing — client guides, `/vs/` pages, cold outreach, and month
 3. **Short sentences, plain English:** Write like a senior engineer explaining a system to a founder. Max 18 words average per sentence.
 4. **Zero AI filler words:** Strictly banned — *unlock, revolutionize, seamless, delve, game-changer, leverage, elevate, empower, supercharge, harness, cutting-edge, transformative, paradigm, synergy, effortless, unleash, streamline, holistic, robust*.
 5. **Honest tradeoffs on comparison pages:** State clearly where the competitor wins and where our client wins. Balanced pages earn more AI citations and convert higher-trust buyers.
+6. **No emojis:** Never use emojis anywhere: headings, body copy, outreach, reports, or social posts. Use words instead.
