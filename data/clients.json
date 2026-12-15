@@ -4,6 +4,7 @@
       "slug": "stackpulse",
       "name": "StackPulse",
       "domain": "stackpulse.io",
+      "dataSource": "demo",
       "category": "Cloud Observability & Uptime",
       "tier": "Scale",
       "mrr": 7500,
@@ -134,7 +135,7 @@
         {
           "check": "301 Redirect Chain Hygiene",
           "status": "warning",
-          "detail": "3 legacy /changelog URLs have 2-hop redirects — fix queued in PR #229."
+          "detail": "3 legacy /changelog URLs have 2-hop redirects \u2014 fix queued in PR #229."
         },
         {
           "check": "Orphan Money Pages Check",
@@ -169,7 +170,7 @@
         },
         {
           "id": "pf-4",
-          "title": "Customer quote — FinTrack Engineering",
+          "title": "Customer quote \u2014 FinTrack Engineering",
           "metric": "Cut MTTR from 27 min to 6 min in 30 days",
           "source": "Verified customer interview (approved for public use)",
           "syncedPages": 5,
@@ -298,22 +299,22 @@
       "offpageQueue": [
         {
           "channel": "Reddit",
-          "target": "r/devops — 'Datadog bill just hit $14k/mo, what are teams actually migrating to?'",
-          "rankSignal": "Google #2 · Cited by Perplexity",
+          "target": "r/devops \u2014 'Datadog bill just hit $14k/mo, what are teams actually migrating to?'",
+          "rankSignal": "Google #2 \u00b7 Cited by Perplexity",
           "draftSummary": "Shares transparent 250-host OpenTelemetry migration breakdown + honest note on where Datadog still wins (APM profiling).",
           "status": "ready_to_post"
         },
         {
           "channel": "Reddit",
-          "target": "r/sre — 'Fastest synthetic uptime checks with Slack incident routing?'",
-          "rankSignal": "Google #4 · Cited by ChatGPT",
+          "target": "r/sre \u2014 'Fastest synthetic uptime checks with Slack incident routing?'",
+          "rankSignal": "Google #4 \u00b7 Cited by ChatGPT",
           "draftSummary": "Posts raw 18-region latency comparison table with zero promotional fluff.",
           "status": "posted"
         },
         {
           "channel": "Directory",
           "target": "DevTools Directory + Cloud Native Landscape + 14 MCP/AI registries",
-          "rankSignal": "DR 64–78 dofollow",
+          "rankSignal": "DR 64\u201378 dofollow",
           "draftSummary": "Manifest built & verified; 11 of 14 listings live and indexed.",
           "status": "in_progress"
         }
@@ -810,7 +811,7 @@
                 "unitUsd": 400
               }
             ],
-            "tierSummary": "2× DR 40+ ($290) + 1× DR 50+ ($400)",
+            "tierSummary": "2\u00d7 DR 40+ ($290) + 1\u00d7 DR 50+ ($400)",
             "linkCount": 3,
             "billing": "monthly",
             "subtotalUsd": 980,
@@ -854,7 +855,7 @@
                 "unitUsd": 290
               }
             ],
-            "tierSummary": "2× DR 30+ ($180) + 1× DR 40+ ($290)",
+            "tierSummary": "2\u00d7 DR 30+ ($180) + 1\u00d7 DR 40+ ($290)",
             "linkCount": 3,
             "billing": "once",
             "subtotalUsd": 650,
@@ -900,7 +901,7 @@
                 "unitUsd": 400
               }
             ],
-            "tierSummary": "2× DR 40+ ($290) + 1× DR 50+ ($400)",
+            "tierSummary": "2\u00d7 DR 40+ ($290) + 1\u00d7 DR 50+ ($400)",
             "linkCount": 3,
             "billing": "monthly",
             "subtotalUsd": 980,
@@ -943,7 +944,7 @@
             "verdict": "SEND",
             "verdictReason": "Their docs list six alert destinations. StackPulse ships an official Helm chart, so it fills a real step on a page that already ranks.",
             "relationship": "Partner",
-            "contact": "Docs maintainers · docs@helmforge.dev",
+            "contact": "Docs maintainers \u00b7 docs@helmforge.dev",
             "fitStep": "Step 4, routing alerts to an on-call tool",
             "status": "awaiting_approval"
           },
@@ -959,7 +960,7 @@
             "verdict": "SEND",
             "verdictReason": "Ranks #4 for 'kubernetes monitoring stack'. The cost section compares per-host pricing only and has no flat-rate option, which is the gap StackPulse fills.",
             "relationship": "Cold Editor",
-            "contact": "Editorial desk · editors@kubecraft.io",
+            "contact": "Editorial desk \u00b7 editors@kubecraft.io",
             "fitStep": "The cost comparison section",
             "status": "awaiting_approval"
           },
@@ -975,7 +976,7 @@
             "verdict": "SEND",
             "verdictReason": "A customer's own engineering post describes the migration to StackPulse but names no tooling page. One link makes the post more useful to its readers.",
             "relationship": "Customer",
-            "contact": "Engineering blog owners · eng-blog@fintrack.app",
+            "contact": "Engineering blog owners \u00b7 eng-blog@fintrack.app",
             "fitStep": "The paragraph describing the alerting change",
             "status": "awaiting_approval"
           },
@@ -991,7 +992,7 @@
             "verdict": "SEND",
             "verdictReason": "The guide ends at 'export your traces' and lists three backends. StackPulse accepts OTLP with no configuration, a real fourth option for that step.",
             "relationship": "Cold Editor",
-            "contact": "Guide maintainers · hello@otelguide.org",
+            "contact": "Guide maintainers \u00b7 hello@otelguide.org",
             "fitStep": "Final step, choosing an OTLP backend",
             "status": "sent"
           },
@@ -1162,7 +1163,7 @@
           "id": "lf-1",
           "title": "Month-end close speed benchmark",
           "metric": "2.4 days vs 11.5 days on NetSuite",
-          "source": "Audit of 48 Series A–C finance teams (Q4 2026)",
+          "source": "Audit of 48 Series A\u2013C finance teams (Q4 2026)",
           "syncedPages": 12,
           "verified": true
         },
@@ -1197,7 +1198,7 @@
       ],
       "contentPipeline": [
         {
-          "title": "LedgerFlow vs NetSuite: 3-year total cost for 50–300 person SaaS",
+          "title": "LedgerFlow vs NetSuite: 3-year total cost for 50\u2013300 person SaaS",
           "route": "/vs/netsuite",
           "type": "Comparison Page",
           "directAnswer40w": true,
@@ -1234,8 +1235,8 @@
       "offpageQueue": [
         {
           "channel": "Reddit",
-          "target": "r/CFO — 'Migrating off QuickBooks before Series B without suffering NetSuite?'",
-          "rankSignal": "Google #1 · Cited by ChatGPT",
+          "target": "r/CFO \u2014 'Migrating off QuickBooks before Series B without suffering NetSuite?'",
+          "rankSignal": "Google #1 \u00b7 Cited by ChatGPT",
           "draftSummary": "Plain-English close-time comparison + realistic implementation timeline.",
           "status": "ready_to_post"
         }
@@ -1553,7 +1554,7 @@
                 "unitUsd": 520
               }
             ],
-            "tierSummary": "2× DR 50+ ($400) + 1× DR 60+ ($520)",
+            "tierSummary": "2\u00d7 DR 50+ ($400) + 1\u00d7 DR 60+ ($520)",
             "linkCount": 3,
             "billing": "monthly",
             "subtotalUsd": 1320,
@@ -1597,7 +1598,7 @@
                 "unitUsd": 520
               }
             ],
-            "tierSummary": "2× DR 50+ ($400) + 1× DR 60+ ($520)",
+            "tierSummary": "2\u00d7 DR 50+ ($400) + 1\u00d7 DR 60+ ($520)",
             "linkCount": 3,
             "billing": "monthly",
             "subtotalUsd": 1320,
@@ -1640,7 +1641,7 @@
             "verdict": "SEND",
             "verdictReason": "Their export docs name three ledger destinations. LedgerFlow has a maintained connector and auto-matches 99.4% of line items, a real step on a ranking docs page.",
             "relationship": "Partner",
-            "contact": "Partner docs team · partners@stripebooks.dev",
+            "contact": "Partner docs team \u00b7 partners@stripebooks.dev",
             "fitStep": "Choosing a ledger destination",
             "status": "awaiting_approval"
           },
@@ -1656,7 +1657,7 @@
             "verdict": "SEND",
             "verdictReason": "Ranks #2 for 'month end close checklist'. The benchmarks section cites a 2022 survey. LedgerFlow has a current, audited figure the editor can use.",
             "relationship": "Cold Editor",
-            "contact": "Guides editor · guides@cfoplaybook.io",
+            "contact": "Guides editor \u00b7 guides@cfoplaybook.io",
             "fitStep": "The 'how long should close take' benchmark",
             "status": "awaiting_approval"
           },
@@ -1672,7 +1673,7 @@
             "verdict": "SEND",
             "verdictReason": "A ranking listicle whose author runs LedgerFlow at two portfolio companies, per their own case study. The product belongs on the list on merit.",
             "relationship": "Customer",
-            "contact": "Blog editors · blog@seriesbfinance.com",
+            "contact": "Blog editors \u00b7 blog@seriesbfinance.com",
             "fitStep": "The shortlist itself",
             "status": "sent"
           },
@@ -1693,7 +1694,8 @@
             "status": "cut"
           }
         ]
-      }
+      },
+      "dataSource": "demo"
     },
     {
       "slug": "querydock",
@@ -1789,7 +1791,7 @@
         {
           "check": "Pricing Fact Sync vs Recent Commits",
           "status": "warning",
-          "detail": "Autopilot flagged storage rate change ($0.12/GB -> $0.09/GB) across 4 older blog posts — PR #188 open."
+          "detail": "Autopilot flagged storage rate change ($0.12/GB -> $0.09/GB) across 4 older blog posts \u2014 PR #188 open."
         }
       ],
       "proofCards": [
@@ -1836,8 +1838,8 @@
       "offpageQueue": [
         {
           "channel": "Reddit",
-          "target": "r/PostgreSQL — 'Best workflow for isolated DB branches per GitHub PR?'",
-          "rankSignal": "Google #3 · Cited by Perplexity",
+          "target": "r/PostgreSQL \u2014 'Best workflow for isolated DB branches per GitHub PR?'",
+          "rankSignal": "Google #3 \u00b7 Cited by Perplexity",
           "draftSummary": "Technical walkthrough of copy-on-write branching with benchmarks.",
           "status": "ready_to_post"
         }
@@ -2093,7 +2095,7 @@
                 "unitUsd": 290
               }
             ],
-            "tierSummary": "1× DR 30+ ($180) + 2× DR 40+ ($290)",
+            "tierSummary": "1\u00d7 DR 30+ ($180) + 2\u00d7 DR 40+ ($290)",
             "linkCount": 3,
             "billing": "monthly",
             "subtotalUsd": 760,
@@ -2134,7 +2136,7 @@
             "verdict": "SEND",
             "verdictReason": "The recipe spins up a preview app but tells readers to 'provision a database yourself'. QueryDock's official Action does that step in one line.",
             "relationship": "Partner",
-            "contact": "Recipe maintainers · maintainers@actionsrecipes.dev",
+            "contact": "Recipe maintainers \u00b7 maintainers@actionsrecipes.dev",
             "fitStep": "Step 3, provisioning a database per pull request",
             "status": "awaiting_approval"
           },
@@ -2150,7 +2152,7 @@
             "verdict": "SEND",
             "verdictReason": "A ranking explainer that describes the technique but has no measured numbers. QueryDock's benchmark is public and reproducible.",
             "relationship": "Cold Editor",
-            "contact": "Editors · editors@pgweekly.dev",
+            "contact": "Editors \u00b7 editors@pgweekly.dev",
             "fitStep": "The performance section",
             "status": "awaiting_approval"
           },
@@ -2171,7 +2173,8 @@
             "status": "cut"
           }
         ]
-      }
+      },
+      "dataSource": "demo"
     },
     {
       "slug": "relaydesk",
@@ -2309,8 +2312,8 @@
       "offpageQueue": [
         {
           "channel": "Reddit",
-          "target": "r/SaaS — 'Intercom Fin per-resolution billing blew past our budget'",
-          "rankSignal": "Google #2 · Cited by ChatGPT",
+          "target": "r/SaaS \u2014 'Intercom Fin per-resolution billing blew past our budget'",
+          "rankSignal": "Google #2 \u00b7 Cited by ChatGPT",
           "draftSummary": "Honest cost breakdown at 10k tickets/month.",
           "status": "ready_to_post"
         }
@@ -2611,7 +2614,7 @@
                 "unitUsd": 400
               }
             ],
-            "tierSummary": "2× DR 40+ ($290) + 2× DR 50+ ($400)",
+            "tierSummary": "2\u00d7 DR 40+ ($290) + 2\u00d7 DR 50+ ($400)",
             "linkCount": 4,
             "billing": "monthly",
             "subtotalUsd": 1380,
@@ -2652,7 +2655,7 @@
                 "unitUsd": 520
               }
             ],
-            "tierSummary": "1× DR 60+ ($520)",
+            "tierSummary": "1\u00d7 DR 60+ ($520)",
             "linkCount": 1,
             "billing": "once",
             "subtotalUsd": 520,
@@ -2693,7 +2696,7 @@
             "verdict": "SEND",
             "verdictReason": "A docs page on routing Slack Connect requests into a help desk. RelayDesk's Slack app is certified on their platform and handles that exact hand-off.",
             "relationship": "Partner",
-            "contact": "Developer docs · devdocs@slackflows.dev",
+            "contact": "Developer docs \u00b7 devdocs@slackflows.dev",
             "fitStep": "Connecting a help desk as the destination",
             "status": "awaiting_approval"
           },
@@ -2709,7 +2712,7 @@
             "verdict": "SEND",
             "verdictReason": "Ranks on page 1 for 'ai support pricing'. The flat-rate section has no worked example, and RelayDesk has a public 10,000-ticket calculation.",
             "relationship": "Cold Editor",
-            "contact": "Editor · editor@supportopsweekly.com",
+            "contact": "Editor \u00b7 editor@supportopsweekly.com",
             "fitStep": "The flat-rate pricing section",
             "status": "awaiting_approval"
           },
@@ -2725,7 +2728,7 @@
             "verdict": "SEND",
             "verdictReason": "The templates guide ranks for 'b2b support sla template' and its tooling paragraph links to two desks. RelayDesk enforces tiered SLAs out of the box.",
             "relationship": "Cold Editor",
-            "contact": "Guides team · hello@b2bcxnotes.com",
+            "contact": "Guides team \u00b7 hello@b2bcxnotes.com",
             "fitStep": "The 'tools that enforce these SLAs' paragraph",
             "status": "awaiting_approval"
           },
@@ -2746,7 +2749,8 @@
             "status": "cut"
           }
         ]
-      }
+      },
+      "dataSource": "demo"
     },
     {
       "slug": "vaultshift",
@@ -2837,7 +2841,7 @@
         {
           "check": "Competitor Citation Slip Alert",
           "status": "warning",
-          "detail": "Vanta published a new SOC 2 pricing guide — VaultShift slipped -2.1% in ChatGPT. Refresh PR #142 queued."
+          "detail": "Vanta published a new SOC 2 pricing guide \u2014 VaultShift slipped -2.1% in ChatGPT. Refresh PR #142 queued."
         }
       ],
       "proofCards": [
@@ -2914,7 +2918,7 @@
           "status": "open",
           "createdAt": "35 mins ago",
           "summary": "Autopilot caught a -2.1% ChatGPT citation dip after Vanta updated their pricing page; refreshes VaultShift's audited 2026 fee table.",
-          "diff": "--- a/app/vs/vanta/page.tsx\n+++ b/app/vs/vanta/page.tsx\n@@ -21,2 +21,5 @@\n+const UPDATED_AUDIT_RANGE = \"Typical Seed startup pays $9,500 total (VaultShift + CPA auditor) vs $18,000–$24,000 bundled.\";"
+          "diff": "--- a/app/vs/vanta/page.tsx\n+++ b/app/vs/vanta/page.tsx\n@@ -21,2 +21,5 @@\n+const UPDATED_AUDIT_RANGE = \"Typical Seed startup pays $9,500 total (VaultShift + CPA auditor) vs $18,000\u2013$24,000 bundled.\";"
         }
       ],
       "articleEngine": {
@@ -3130,7 +3134,7 @@
                 "unitUsd": 400
               }
             ],
-            "tierSummary": "2× DR 50+ ($400)",
+            "tierSummary": "2\u00d7 DR 50+ ($400)",
             "linkCount": 2,
             "billing": "monthly",
             "subtotalUsd": 800,
@@ -3171,7 +3175,7 @@
             "verdict": "SEND",
             "verdictReason": "A CPA firm that audited 14 VaultShift customers this year. Their readiness guide has an 'evidence tooling' step with no named tool.",
             "relationship": "Partner",
-            "contact": "Practice marketing · marketing@auditbridge.cpa",
+            "contact": "Practice marketing \u00b7 marketing@auditbridge.cpa",
             "fitStep": "The evidence tooling step",
             "status": "awaiting_approval"
           },
@@ -3187,7 +3191,7 @@
             "verdict": "SEND",
             "verdictReason": "Ranks #3 for 'soc 2 budget'. The table shows bundled platform pricing only. VaultShift has audited figures for the unbundled route.",
             "relationship": "Cold Editor",
-            "contact": "Blog editor · editor@seedstagesecurity.com",
+            "contact": "Blog editor \u00b7 editor@seedstagesecurity.com",
             "fitStep": "The budget table",
             "status": "awaiting_approval"
           },
@@ -3208,7 +3212,8 @@
             "status": "cut"
           }
         ]
-      }
+      },
+      "dataSource": "demo"
     },
     {
       "slug": "metricloom",
@@ -3533,7 +3538,7 @@
                 "unitUsd": 180
               }
             ],
-            "tierSummary": "2× DR 30+ ($180)",
+            "tierSummary": "2\u00d7 DR 30+ ($180)",
             "linkCount": 2,
             "billing": "monthly",
             "subtotalUsd": 360,
@@ -3576,7 +3581,7 @@
             "verdict": "SEND",
             "verdictReason": "The guide's table of script weights lists four analytics SDKs. MetricLoom's 4.1KB build is verified on Bundlephobia and belongs in the same table.",
             "relationship": "Cold Editor",
-            "contact": "Handbook maintainers · maintainers@webperfhandbook.dev",
+            "contact": "Handbook maintainers \u00b7 maintainers@webperfhandbook.dev",
             "fitStep": "The analytics rows of the script-weight table",
             "status": "awaiting_approval"
           },
@@ -3597,7 +3602,8 @@
             "status": "cut"
           }
         ]
-      }
+      },
+      "dataSource": "demo"
     },
     {
       "slug": "shipbridge",
@@ -3720,7 +3726,7 @@
       "offpageQueue": [
         {
           "channel": "Reddit",
-          "target": "r/typescript — 'Cut 22-minute monorepo CI down to 6 minutes'",
+          "target": "r/typescript \u2014 'Cut 22-minute monorepo CI down to 6 minutes'",
           "rankSignal": "Google #3",
           "draftSummary": "Posted benchmark breakdown.",
           "status": "posted"
@@ -3922,7 +3928,7 @@
                 "unitUsd": 290
               }
             ],
-            "tierSummary": "2× DR 40+ ($290)",
+            "tierSummary": "2\u00d7 DR 40+ ($290)",
             "linkCount": 2,
             "billing": "monthly",
             "subtotalUsd": 580,
@@ -3965,7 +3971,7 @@
             "verdict": "SEND",
             "verdictReason": "Their CI caching guide lists compatible cache hosts. ShipBridge implements the same cache protocol and is tested against their latest release.",
             "relationship": "Partner",
-            "contact": "Docs team · docs@turbostack.dev",
+            "contact": "Docs team \u00b7 docs@turbostack.dev",
             "fitStep": "The list of compatible remote cache hosts",
             "status": "awaiting_approval"
           },
@@ -3986,7 +3992,8 @@
             "status": "cut"
           }
         ]
-      }
+      },
+      "dataSource": "demo"
     }
   ]
 }

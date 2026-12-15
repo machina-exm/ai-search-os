@@ -355,6 +355,8 @@ export interface Client {
   aiCitationDelta: number;
   googleClicks30d: number;
   googleClicksDelta: number;
+  /** "demo" marks a fictional seed client whose domain belongs to someone else. Skills skip live checks and paid orders for it. */
+  dataSource?: "demo" | "live";
   openPrs: number;
   mergedPrs30d: number;
   autopilotEnabled: boolean;

@@ -18,6 +18,7 @@ Architecture: **1 Shared Brain + 3 Connected Lanes**
    - Never pay for a backlink order. A LinkDR order is queued as a prefilled checkout link, and the operator approves it and pays in the browser.
    - Never send a link-outreach pitch without human approval in `data/clients.json`.
 5. **Keep the dashboard in sync.** Whenever you add a prospect teardown, create a client PR, log an autopilot run, or update the founder brief, update the corresponding JSON file in `data/` so the live Control Center reflects it immediately.
+6. **Demo clients are fictional.** A client with `"dataSource": "demo"` in `data/clients.json` uses a domain that belongs to someone else. Run no live tool calls against its domain (DataForSEO, scrapes, AI-citation checks), queue no paid LinkDR order and draft no real outreach for it, and say in one line that the client is demo data. Use its existing JSON and `proof-kb.md` as-is.
 
 ## Workspace Commands (Skills)
 - `/prospect <domain>` — Run Lane 1 qualification, AI-visibility teardown, and staged outreach draft.
