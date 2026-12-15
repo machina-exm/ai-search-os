@@ -8,3 +8,4 @@ Every piece of writing — client guides, `/vs/` pages, cold outreach, and month
 4. **Zero AI filler words:** Strictly banned — *unlock, revolutionize, seamless, delve, game-changer, leverage, elevate, empower, supercharge, harness, cutting-edge, transformative, paradigm, synergy, effortless, unleash, streamline, holistic, robust*.
 5. **Honest tradeoffs on comparison pages:** State clearly where the competitor wins and where our client wins. Balanced pages earn more AI citations and convert higher-trust buyers.
 6. **No emojis:** Never use emojis anywhere: headings, body copy, outreach, reports, or social posts. Use words instead.
+7. **No bullet lists:** Never use bullet lists anywhere: guides, pages, outreach, reports, or social posts. Write the points as short sentences in a paragraph instead.
